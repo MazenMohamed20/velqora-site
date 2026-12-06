@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="A business task flowing into a VELQORA AI agent and out to results">
+  <rect width="640" height="420" rx="16" fill="#0c1120"/>
+  <!-- connectors -->
+  <path d="M170 210 H 250" stroke="#2a3560" stroke-width="3" fill="none"/>
+  <path d="M390 160 L 470 110" stroke="#2a3560" stroke-width="3" fill="none"/>
+  <path d="M390 210 H 470" stroke="#2a3560" stroke-width="3" fill="none"/>
+  <path d="M390 260 L 470 310" stroke="#2a3560" stroke-width="3" fill="none"/>
+  <!-- person / business task -->
+  <g>
+    <rect x="60" y="140" width="110" height="140" rx="14" fill="#101736" stroke="#2a3560" stroke-width="2"/>
+    <circle cx="115" cy="182" r="17" fill="#a8b0d4"/>
+    <rect x="88" y="206" width="54" height="40" rx="20" fill="#a8b0d4"/>
+    <rect x="82" y="118" width="66" height="14" rx="7" fill="#2a3560"/>
+    <rect x="92" y="100" width="46" height="10" rx="5" fill="#2a3560"/>
+  </g>
+  <!-- AI agent core -->
+  <g>
+    <rect x="250" y="120" width="140" height="180" rx="16" fill="#4f7cff"/>
+    <path d="M296 172 l24 60 l10 -24 h26 l-30 -72 h-20 l-30 72 h26 z" fill="#ffffff" opacity="0.96"/>
+    <rect x="272" y="248" width="96" height="12" rx="6" fill="#ffffff" opacity="0.55"/>
+    <rect x="288" y="266" width="64" height="10" rx="5" fill="#ffffff" opacity="0.35"/>
+  </g>
+  <!-- outputs: chat, document, chart -->
+  <g>
+    <rect x="470" y="72" width="110" height="76" rx="12" fill="#101736" stroke="#2a3560" stroke-width="2"/>
+    <rect x="486" y="92" width="78" height="24" rx="12" fill="none" stroke="#a8b0d4" stroke-width="3"/>
+    <path d="M500 116 l-8 12 l18 -8 z" fill="#a8b0d4"/>
+    <rect x="470" y="172" width="110" height="76" rx="12" fill="#101736" stroke="#2a3560" stroke-width="2"/>
+    <rect x="488" y="190" width="56" height="6" rx="3" fill="#a8b0d4"/>
+    <rect x="488" y="204" width="74" height="6" rx="3" fill="#a8b0d4"/>
+    <rect x="488" y="218" width="44" height="6" rx="3" fill="#a8b0d4"/>
+    <rect x="470" y="272" width="110" height="76" rx="12" fill="#101736" stroke="#2a3560" stroke-width="2"/>
+    <rect x="490" y="316" width="10" height="18" rx="3" fill="#4f7cff"/>
+    <rect x="508" y="304" width="10" height="30" rx="3" fill="#4f7cff"/>
+    <rect x="526" y="294" width="10" height="40" rx="3" fill="#4f7cff"/>
+    <rect x="544" y="308" width="10" height="26" rx="3" fill="#4f7cff"/>
+  </g>
+  <!-- captions -->
+  <text x="115" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#a8b0d4" text-anchor="middle">TASK</text>
+  <text x="320" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#a8b0d4" text-anchor="middle">AI AGENT</text>
+  <text x="525" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#a8b0d4" text-anchor="middle">RESULTS</text>
+</svg>

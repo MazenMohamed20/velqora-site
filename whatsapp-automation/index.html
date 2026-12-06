@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" href="/assets/fonts/poppins-800.woff" as="font" type="font/woff" crossorigin>
+<title>WhatsApp Automation: What a Small Build Really Does | VELQORA</title>
+<meta name="description" content="How a small local parser turns a messy WhatsApp message into a structured request, what it cannot do, and what VELQORA builds for business.">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<script src="../theme.js"></script>
+<link rel="canonical" href="https://velqora-b1r.pages.dev/whatsapp-automation/">
+<link rel="alternate" hreflang="en" href="https://velqora-b1r.pages.dev/whatsapp-automation/">
+<link rel="alternate" hreflang="ar" href="https://velqora-b1r.pages.dev/ar/whatsapp-automation/">
+<link rel="alternate" hreflang="x-default" href="https://velqora-b1r.pages.dev/whatsapp-automation/">
+
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VELQORA">
+<meta property="og:title" content="WhatsApp Automation: What a Small Build Really Does | VELQORA">
+<meta property="og:description" content="How a small local parser turns a messy WhatsApp message into a structured request, what it cannot do, and what VELQORA builds for business.">
+<meta property="og:url" content="https://velqora-b1r.pages.dev/whatsapp-automation/">
+<meta property="og:image" content="https://velqora-b1r.pages.dev/assets/og-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "VELQORA",
+  "url": "https://velqora-b1r.pages.dev/",
+  "logo": "https://velqora-b1r.pages.dev/assets/v-mark.png",
+  "description": "VELQORA builds AI agents and practical AI solutions for business.",
+  "employee": {
+    "@type": "Person",
+    "name": "Mazen Mohamed",
+    "alternateName": "مازن محمد",
+    "jobTitle": "Chief Executive Officer"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/velqora-agents/",
+    "https://www.youtube.com/@VelqoraLab-x9d",
+    "https://www.instagram.com/velqora_lab/",
+    "https://www.tiktok.com/@velqora972"
+  ]
+}
+</script>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site" id="top">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="../">
+      <img src="../assets/favicon-192.png" alt="VELQORA V mark" width="38" height="38">
+      <span>VELQORA</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="../#services">Services</a>
+      <a href="../#about">About</a>
+      <a href="../lab/">VELQORA Lab</a>
+      <a href="../akama/">Akama</a>
+      <a href="../#contact">Contact</a>
+    </nav><div class="lang-switch" role="group" aria-label="Language"><a class="cur" aria-current="true" href="#" hreflang="en" lang="en">EN</a><span>/</span><a href="../ar/whatsapp-automation/" hreflang="ar" lang="ar">AR</a></div>
+  </div>
+</header>
+
+<main>
+<section class="lb-hero">
+  <div class="wrap lb-hero-grid">
+    <div>
+      <p class="lb-kick">Services</p>
+      <h1 class="lb-title">WhatsApp automation, built small</h1>
+      <p class="lb-lead">Most teams do not need a bot that pretends to be human. They need the messy message turned into something a person can act on. That is what we build, and what we test in the open.</p>
+      <div class="cta-row"><a class="btn btn-primary" href="https://www.instagram.com/velqora_lab/">Message us on Instagram</a><a class="btn btn-ghost" href="../lab/">See the Lab builds</a></div>
+    </div>
+  </div>
+</section>
+<section class="lb-sec">
+  <div class="wrap">
+    <h2 class="lb-h reveal">What we actually built</h2>
+    <div class="lb-prose">
+<p class="calm">VELQORA Lab 03 is a small local Python build. A messy message goes in, and it returns four things: the request type, the site, the date that was asked for, and the words the rule picked up. It also lists the questions that are still missing.</p>
+<p class="calm">It is a draft for a person to check. There is no model inside it, it sends nothing, and it changes nothing on any site.</p>
+<ul class="lb-list">
+  <li>One fixed set of message shapes, written by hand</li>
+  <li>Output a person reads before anything happens</li>
+  <li>The rule that fired is shown, so a wrong draft is easy to spot</li>
+</ul>
+<p class="calm"><a class="lb-watch" href="https://youtu.be/j17x0aeJUxE">Watch the Lab 03 build<span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+  </div>
+</section>
+<section class="lb-sec">
+  <div class="wrap">
+    <h2 class="lb-h reveal">What it cannot do</h2>
+    <div class="lb-prose">
+<p class="calm">This is where most WhatsApp automation claims fall apart, so here is the same list we say out loud:</p>
+<ul class="lb-list">
+  <li>It does not understand messages that do not match its rules, and it says so instead of guessing</li>
+  <li>It does not answer customers</li>
+  <li>It does not send anything on its own</li>
+  <li>It does not edit a site, a sheet or a booking</li>
+</ul>
+    </div>
+  </div>
+</section>
+<section class="lb-sec">
+  <div class="wrap">
+    <h2 class="lb-h reveal">What VELQORA builds</h2>
+    <div class="lb-prose">
+<p class="calm">Message intake that turns incoming messages into requests a person approves. An assistant that answers from your own documents. An agent that calls the tools you already use, inside limits you set.</p>
+<p class="calm">These are offerings. We have no published client results, and we will not invent any.</p>
+    </div>
+  </div>
+</section>
+<section class="lb-sec lb-end">
+  <div class="wrap lb-endrow">
+    <p class="lb-led">VELQORA is led by CEO Mazen Mohamed.</p>
+    <a class="lb-back" href="../">Back to the homepage<span aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer pro">
+  <div class="wrap pf-grid">
+    <div class="pf-brand">
+      <a class="brand" href="../"><img src="../assets/favicon-192.png" alt="VELQORA V mark" width="46" height="46"><span>VELQORA</span></a>
+      <p>AI agents for business and AI education.</p>
+      <div class="social">
+        <a href="https://www.linkedin.com/company/velqora-agents/" aria-label="VELQORA on LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@VelqoraLab-x9d" aria-label="VELQORA on YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.7 2 12 2 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.5.4 7.8.4 7.8.4s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.5.4-4.8.4-4.8zM10 15.3V8.7L15.5 12 10 15.3z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/velqora_lab/" aria-label="VELQORA on Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@velqora972" aria-label="VELQORA on TikTok" title="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.3 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1.1v6.1c0 5.2-5.6 6.8-8.3 3.1-1.7-2.4-.7-6.6 3.5-6.9v3.3c-.4.1-.7.2-1 .4-.9.6-1 1.8-.4 2.6.8 1.1 2.7.5 2.7-1.5V3h3.5z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1AEC5iHKeW/" aria-label="VELQORA on Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg>
+        </a>
+      </div>
+    </div>
+    <nav class="pf-col" aria-label="Footer navigation">
+      <h4>Explore</h4>
+      <a href="../#services">Services</a>
+      <a href="../#about">About</a>
+      <a href="../ai-automation-agency/">AI automation</a>
+      <a href="../whatsapp-automation/">WhatsApp automation</a>
+      <a href="../lab/">VELQORA Lab</a>
+    </nav>
+    <div class="pf-col">
+      <h4>Contact</h4>
+      <a href="https://www.instagram.com/velqora_lab/">Instagram</a>
+      <a href="https://www.linkedin.com/company/velqora-agents/">LinkedIn</a>
+      <a href="https://www.youtube.com/@VelqoraLab-x9d">YouTube</a>
+      <a href="https://www.facebook.com/share/1AEC5iHKeW/">Facebook</a>
+      <a href="https://www.tiktok.com/@velqora972">TikTok</a>
+    </div>
+  </div>
+  <div class="wrap pf-bottom">
+    <p>&copy; 2026 VELQORA. All rights reserved.</p>
+    <p>Led by CEO Mazen Mohamed</p>
+  </div>
+</footer>
+
+<script defer src="../app.js"></script>
+</body>
+</html>

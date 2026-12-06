@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Define, Build, Test checklist">
+<rect width="640" height="420" rx="24" fill="#0d0a17"/>
+<rect x="70" y="50" width="500" height="320" rx="18" fill="#120d1f" stroke="#34285a" stroke-width="2"/>
+<g font-family="Poppins,Arial,Helvetica,sans-serif" font-weight="800" font-size="24" fill="#f2eefc">
+<circle cx="120" cy="130" r="18" fill="#6a28d9"/><path d="M111 130 l7 7 l13 -14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="156" y="139">Define the problem</text>
+<circle cx="120" cy="205" r="18" fill="#6a28d9"/><path d="M111 205 l7 7 l13 -14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="156" y="214">Build the agent</text>
+<circle cx="120" cy="280" r="18" fill="#6a28d9"/><path d="M111 280 l7 7 l13 -14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="156" y="289">Test and show the limits</text></g>
+</svg>

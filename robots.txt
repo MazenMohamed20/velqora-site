@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velqora-b1r.pages.dev/sitemap.xml

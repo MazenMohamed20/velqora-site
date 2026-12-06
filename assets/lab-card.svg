@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="VELQORA Lab: from problem to AI experiment. Define, Build, Test.">
+<rect width="600" height="600" rx="28" fill="#120d1f"/>
+<rect x="30" y="30" width="540" height="540" rx="22" fill="none" stroke="#34285a" stroke-width="3"/>
+<g font-family="Poppins,Arial,Helvetica,sans-serif" font-weight="900" fill="#f2eefc">
+<text x="64" y="120" font-size="22" letter-spacing="6" fill="#b79cf5">VELQORA LAB</text>
+<text x="64" y="215" font-size="62">FROM</text><text x="64" y="282" font-size="62">PROBLEM</text><text x="64" y="349" font-size="62" fill="#9b6ef5">TO AI</text><text x="64" y="416" font-size="62" fill="#9b6ef5">EXPERIMENT</text></g>
+<g font-family="Poppins,Arial,Helvetica,sans-serif" font-weight="800" font-size="20" letter-spacing="3">
+<rect x="64" y="460" width="132" height="56" rx="14" fill="#f2eefc"/><text x="130" y="496" text-anchor="middle" fill="#08060f">DEFINE</text>
+<rect x="212" y="460" width="132" height="56" rx="14" fill="#6a28d9"/><text x="278" y="496" text-anchor="middle" fill="#fff">BUILD</text>
+<rect x="360" y="460" width="132" height="56" rx="14" fill="none" stroke="#9b6ef5" stroke-width="3"/><text x="426" y="496" text-anchor="middle" fill="#f2eefc">TEST</text></g>
+</svg>
