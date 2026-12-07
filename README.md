@@ -1,25 +1,48 @@
 # VELQORA website
 
-Source of the VELQORA site: AI agents and AI education.
+Source of the VELQORA site: practical AI agents for business, and open lessons on how AI works. English and Arabic.
 
-This is a plain static site, HTML and CSS with a little vanilla JavaScript. There is no build step and no dependencies: what is in this repository is exactly what is served.
+Live: <https://velqora-b1r.pages.dev/>
+
+## What it is
+
+A plain static site: HTML, CSS and a little vanilla JavaScript. No framework, no build step, no dependencies. What is in this repository is exactly what is served.
 
 ## Pages
 
-- `index.html` - home, English
-- `ar/` - the Arabic version of every page
-- `lab/` - the VELQORA Lab episodes page
-- `akama/` - the Akama app page
-- `ai-automation-agency/` and `whatsapp-automation/` - service pages
+| Path | Content |
+| --- | --- |
+| `index.html` | Home (English): services, about, process |
+| `ar/` | Arabic version of every page (right-to-left) |
+| `ai-automation-agency/` | AI automation service page |
+| `whatsapp-automation/` | WhatsApp automation service page |
+| `lab/` | VELQORA Lab episodes page |
+| `akama/` | Page for the Akama app |
+
+Shared files: `styles.css`, `app.js` (navigation, sticky header, scroll animations; add `?static` to the URL to turn animations off), `theme.js`, `intro.js`, `404.html`, `favicon.ico`, `robots.txt`, `sitemap.xml`, and `assets/`.
+
+## Security headers
+
+`_headers` sets a strict Content-Security-Policy (same-origin scripts, styles, images and fonts only, no outbound connections, no framing) plus `nosniff`, `X-Frame-Options: DENY`, a restrictive Permissions-Policy and cross-origin isolation headers. Cloudflare Pages applies this file at the edge.
 
 ## Run it locally
 
-Open `index.html` in a browser, or serve the folder:
+```bash
+git clone https://github.com/MazenMohamed20/velqora-site.git
+cd velqora-site
+python3 -m http.server 8080
+```
 
-    python3 -m http.server 8080
+Open `http://localhost:8080`. Opening `index.html` directly also works for a quick look.
 
 ## Deployment
 
-The site is deployed on Cloudflare Pages and is live at https://velqora-b1r.pages.dev/
+Deployed on Cloudflare Pages. Pushing to the production branch publishes it. There is no compile step, so the deployed files are the files in this repository.
 
-Pushing to the production branch publishes it. There is no compilation step, so the deployed files are the files in this repository.
+## بالعربية
+
+كود موقع VELQORA: وكلاء ذكاء اصطناعي للأعمال ودروس مفتوحة عن كيف يعمل الذكاء الاصطناعي. موقع ثابت بلغتين (الإنجليزية والعربية)، بلا إطار عمل وبلا خطوة بناء، ومنشور على Cloudflare Pages. النسخة العربية لكل صفحة داخل مجلد `ar/`.
+
+## Author
+
+Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
