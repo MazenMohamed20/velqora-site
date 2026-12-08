@@ -2,6 +2,10 @@
   <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/17-repo-velqora-site.png" alt="velqora-site" width="100%">
 </p>
 
+<p align="center">
+  <img src="1-velqora-home.png" alt="VELQORA website home page" width="100%">
+</p>
+
 # VELQORA website
 
 Source of the VELQORA site: practical AI agents for business, and open lessons on how AI works. English and Arabic.
