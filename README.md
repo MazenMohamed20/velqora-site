@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/17-repo-velqora-site.png" alt="velqora-site" width="100%">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/34-repo-velqora-site.png" alt="velqora-site" width="100%">
 </p>
 
 <p align="center">
@@ -54,4 +54,5 @@ Deployed on Cloudflare Pages. Pushing to the production branch publishes it. The
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
 
